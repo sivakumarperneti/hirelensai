@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L1 &amp; Technical Screening Prep: How to Explain Projects Clearly in 90 Seconds — HireLens AI</title>
+  <meta name="description" content="An IT recruiter shares a 90-second project explanation framework, how L1 screening rounds evaluate candidates, and how to handle tough technical follow-ups." />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .article-header {
+      border-bottom: 1px solid var(--glass-border);
+      padding-bottom: 22px;
+      margin-bottom: 26px;
+    }
+    .article-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .callout-box {
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      margin: 24px 0;
+    }
+    .framework-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin: 22px 0;
+    }
+    .step-box {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+    }
+    .step-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .step-box h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+    .step-box p {
+      font-size: 0.9rem;
+      margin-bottom: 0;
+    }
+    .script-box {
+      padding: 20px 22px;
+      border-radius: var(--radius-md);
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      margin: 16px 0 24px;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 22px 0;
+      font-size: 0.94rem;
+    }
+    .comparison-table th,
+    .comparison-table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .comparison-table th {
+      color: var(--text-primary);
+      font-weight: 700;
+      background: var(--pill-bg);
+    }
+    .comparison-table td {
+      color: var(--text-secondary);
+    }
+    .inline-cta {
+      padding: 26px;
+      margin-top: 34px;
+      border-radius: var(--radius-md);
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .disclosure-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="glass-panel nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-dot">HL</span>
+        <span>HireLens AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#articles" class="active">Articles</a>
+        <a href="../index.html#starter-kit">ATS Starter Kit</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy &amp; Disclosure</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" type="button">Dark Glass</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="glass-panel page-card">
+      <p class="disclosure-note">
+        Transparency Note: Some links on this page may point to our own digital templates or recommended career tools at no extra cost to you.
+      </p>
+
+      <div class="article-header">
+        <div class="article-meta-row">
+          <span class="tag-pill">Interview Prep</span>
+          <span>Published Nov 2026</span>
+          <span>&bull;</span>
+          <span>6 min read</span>
+          <span>&bull;</span>
+          <span>By HireLens Editorial (IT Recruitment Desk)</span>
+        </div>
+        <h1>L1 &amp; Technical Screening Prep: How to Explain Projects Clearly in 90 Seconds</h1>
+        <p style="font-size: 1.08rem; color: var(--text-secondary); margin-bottom: 0;">
+          Most candidates lose L1 interviews in the first three minutes—not because they lack technical skill, but because they ramble through a 6-minute biography without explaining what they personally built or why it mattered.
+        </p>
+      </div>
+
+      <h2>1. What L1 Interviewers Actually Evaluate</h2>
+      <p>
+        Whether your first-round (L1) interview is with a technical recruiter, a senior engineer, or a hiring manager, their scorecard comes down to four practical signals:
+      </p>
+      <ul>
+        <li><strong>Hands-On Ownership vs. Team Passenger:</strong> Can you clearly separate <em>"what the team built"</em> from <em>"what I personally designed, coded, tested, or fixed"</em>?</li>
+        <li><strong>Architecture &amp; Decision Clarity:</strong> Do you know <em>why</em> your project used Redis, Kafka, or React instead of merely reciting tool names from your resume?</li>
+        <li><strong>Structured Communication:</strong> Can you answer a question in 60–90 seconds and pause cleanly so the interviewer can ask deeper follow-ups?</li>
+        <li><strong>Honesty Under Pressure:</strong> When you do not know an edge case, do you reason through it logically instead of guessing blindly?</li>
+      </ul>
+
+      <div class="callout-box">
+        <strong>Recruiter Observation:</strong> Interviewers rarely reject candidates for pausing 3 seconds to organize a thought. They reject candidates who speak for 5 uninterrupted minutes without answering the question asked.
+      </div>
+
+      <h2>2. The 90-Second "C-A-O-I" Project Framework</h2>
+      <p>
+        Whenever an interviewer says, <em>"Tell me about yourself"</em> or <em>"Walk me through your most recent project,"</em> structure your answer into four timed blocks totaling 90 seconds:
+      </p>
+
+      <div class="framework-grid">
+        <div class="step-box">
+          <span class="step-badge">0–20 Seconds</span>
+          <h3>1. Context</h3>
+          <p>State your role, years of experience, and the business problem your application or system solves in one plain sentence.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-badge">20–45 Seconds</span>
+          <h3>2. Architecture &amp; Stack</h3>
+          <p>Name the core tech stack, data flow, and scale (users, requests per second, or deployment environment).</p>
+        </div>
+        <div class="step-box">
+          <span class="step-badge">45–75 Seconds</span>
+          <h3>3. Personal Ownership</h3>
+          <p>Highlight 2 specific modules, APIs, pipelines, or bottlenecks you personally built or resolved.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-badge">75–90 Seconds</span>
+          <h3>4. Measurable Impact</h3>
+          <p>Close with one concrete result—faster response time, reduced manual effort, higher test coverage, or fewer production bugs.</p>
+        </div>
+      </div>
+
+      <h2>3. Example 90-Second Answer (Before vs. After)</h2>
+      <p>
+        Notice how shifting from passive team descriptions to structured ownership makes the exact same experience sound far more senior:
+      </p>
+      <div class="script-box">
+        <strong>Sample Script (Backend / Full-Stack Role):</strong><br /><br />
+        "I'm a backend developer with 3.5 years of experience building Node.js and PostgreSQL services for a B2B logistics platform that tracks around 40,000 daily shipments. Over the past year, I owned the order-tracking microservice and webhook notification pipeline deployed on AWS ECS.<br /><br />
+        One major bottleneck we hit was slow status updates during peak evening hours due to repeated database polling. I redesigned the update flow using Redis caching and an SQS worker queue, which cut average API response times from 650ms down to 140ms and eliminated duplicate customer alerts. Happy to dive deeper into the queue retry logic or database indexing if you'd like."
+      </div>
+      <p>
+        That closing sentence—<em>"Happy to dive deeper into X or Y"</em>—gives the interviewer an effortless hook to ask questions in an area where you are already prepared.
+      </p>
+
+      <h2>4. High-Frequency L1 Traps &amp; How to Handle Them</h2>
+
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Common L1 Question / Trap</th>
+            <th>Weak Response Pattern</th>
+            <th>Strong Recruiter-Approved Response</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>"Why are you looking for a change?"</strong></td>
+            <td>Complaining about current manager, work pressure, or low pay.</td>
+            <td>Focus forward: seeking larger system scale, stronger product ownership, or deeper alignment with your target tech stack.</td>
+          </tr>
+          <tr>
+            <td><strong>"Tell me about a production bug you fixed."</strong></td>
+            <td>Saying <em>"Everything usually runs smoothly, no major issues."</em></td>
+            <td>Walk through symptom &rarr; root-cause debugging &rarr; hotfix &rarr; automated test or alert added to prevent recurrence.</td>
+          </tr>
+          <tr>
+            <td><strong>"What is your current &amp; expected CTC?"</strong></td>
+            <td>Sounding evasive or quoting an unrealistic number without market context.</td>
+            <td>State your fixed + variable breakdown clearly, share a researched range, and confirm flexibility based on role scope.</td>
+          </tr>
+          <tr>
+            <td><strong>Technical question you don't know</strong></td>
+            <td>Making up a confident-sounding wrong answer.</td>
+            <td>Say <em>"I haven't used that exact feature in production, but based on how [related concept] works, here is how I'd approach it..."</em></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5. Your 30-Minute Pre-Interview Checklist</h2>
+      <ol style="padding-left: 20px; color: var(--text-secondary); margin-bottom: 18px;">
+        <li><strong>Re-read every skill on your resume:</strong> Anything listed on page one is fair game for L1 rapid-fire questions.</li>
+        <li><strong>Prepare two project stories:</strong> One focused on a feature you built end-to-end, and one focused on debugging or performance optimization.</li>
+        <li><strong>Prepare two smart questions for the interviewer:</strong> Ask about team release cycles, current engineering priorities, or what success looks like in the first 90 days.</li>
+      </ol>
+
+      <div class="inline-cta">
+        <div style="max-width: 580px;">
+          <span class="tag-pill">Interview &amp; Resume Toolkit</span>
+          <h3 style="margin: 10px 0 6px; font-size: 1.25rem;">Want AI Mock-Interview Prompts &amp; an Application Tracker?</h3>
+          <p style="margin-bottom: 0; font-size: 0.94rem;">
+            Grab <strong>The AI Job Search &amp; ATS Starter Kit</strong>—includes 3 ATS-safe resume templates, 50+ AI prompts for resume tuning &amp; interview practice, and a follow-up tracker.
+          </p>
+        </div>
+        <a href="../index.html#starter-kit" class="btn-primary">View Starter Kit &rarr;</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="glass-panel footer-inner">
+      <div>&copy; 2026 HireLens AI. Built for smarter job searches.</div>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../privacy.html#affiliate-disclosure">Affiliate Disclosure</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById("themeToggle");
+    if (localStorage.getItem("hirelens-theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeToggle.textContent = "Light Glass";
+    }
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      document.documentElement.toggleAttribute("data-theme", !isDark);
+      localStorage.setItem("hirelens-theme", isDark ? "light" : "dark");
+      themeToggle.textContent = isDark ? "Dark Glass" : "Light Glass";
+    });
+  </script>
+</body>
+</html>
