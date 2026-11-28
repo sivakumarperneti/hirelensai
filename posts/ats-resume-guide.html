@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How ATS Resume Scanners Actually Filter Resumes (And How to Fix Formatting Issues) — HireLens AI</title>
+  <meta name="description" content="An IT recruiter explains how Applicant Tracking Systems (ATS) parse resumes, why multi-column designs fail, and how to format your resume to pass screening." />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    /* Article-Specific Enhancements */
+    .article-header {
+      border-bottom: 1px solid var(--glass-border);
+      padding-bottom: 22px;
+      margin-bottom: 26px;
+    }
+    .article-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .callout-box {
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      margin: 24px 0;
+    }
+    .callout-box strong {
+      color: var(--text-primary);
+    }
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 22px 0;
+      font-size: 0.94rem;
+    }
+    .comparison-table th,
+    .comparison-table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .comparison-table th {
+      color: var(--text-primary);
+      font-weight: 700;
+      background: var(--pill-bg);
+    }
+    .comparison-table td {
+      color: var(--text-secondary);
+    }
+    .inline-cta {
+      padding: 26px;
+      margin-top: 34px;
+      border-radius: var(--radius-md);
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .disclosure-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="glass-panel nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-dot">HL</span>
+        <span>HireLens AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#articles" class="active">Articles</a>
+        <a href="../index.html#starter-kit">ATS Starter Kit</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy &amp; Disclosure</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" type="button">Dark Glass</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="glass-panel page-card">
+      <p class="disclosure-note">
+        Transparency Note: Some links on this page may point to our own digital templates or recommended career tools at no extra cost to you.
+      </p>
+
+      <div class="article-header">
+        <div class="article-meta-row">
+          <span class="tag-pill">ATS &amp; Resumes</span>
+          <span>Published Nov 2026</span>
+          <span>&bull;</span>
+          <span>6 min read</span>
+          <span>&bull;</span>
+          <span>By HireLens Editorial (IT Recruitment Desk)</span>
+        </div>
+        <h1>How ATS Resume Scanners Actually Filter Resumes (And How to Fix Formatting Issues)</h1>
+        <p style="font-size: 1.08rem; color: var(--text-secondary); margin-bottom: 0;">
+          If you apply to dozens of tech or corporate roles and rarely hear back, the problem is often not your experience—it is how automated software reads your file before a human recruiter ever opens it.
+        </p>
+      </div>
+
+      <h2>1. The Biggest Myth About Applicant Tracking Systems (ATS)</h2>
+      <p>
+        Many job seekers believe an ATS is an artificial intelligence robot that automatically deletes 90% of resumes. In reality, most enterprise systems (such as Workday, Greenhouse, Lever, and Naukri RMS) act as <strong>searchable candidate databases</strong>.
+      </p>
+      <p>
+        Here is what happens behind the scenes when you click "Apply":
+      </p>
+      <ul>
+        <li><strong>Text Extraction (Parsing):</strong> The software strips away visual styling and converts your PDF or DOCX into plain structured fields—Name, Contact Info, Skills, Work History, and Education.</li>
+        <li><strong>Keyword &amp; Boolean Indexing:</strong> Recruiters run targeted Boolean searches inside the database (for example: <code>("Java" OR "Spring Boot") AND "Microservices" AND "AWS"</code>).</li>
+        <li><strong>Knockout Questions:</strong> Basic screening questions (work authorization, notice period, years of core experience) filter eligibility first.</li>
+      </ul>
+
+      <div class="callout-box">
+        <strong>Recruiter Reality Check:</strong> If a two-column graphic template scrambles your text during parsing, your skills never get indexed into the database. When a recruiter searches for your exact tech stack, your profile simply does not appear.
+      </div>
+
+      <h2>2. Five Formatting Mistakes That Break ATS Parsing</h2>
+      <p>
+        Creative Canva templates look impressive to the human eye, but they frequently confuse text parsers. Avoid these five common traps:
+      </p>
+
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Formatting Trap</th>
+            <th>What Goes Wrong in ATS</th>
+            <th>Recruiter-Approved Fix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Multi-Column Layouts &amp; Sidebars</strong></td>
+            <td>Parsers read left-to-right across the entire page width, merging your skills column into your job dates.</td>
+            <td>Use a clean, top-to-bottom <strong>single-column layout</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Headers &amp; Footers for Contact Info</strong></td>
+            <td>Many parsers ignore header/footer zones completely, leaving your phone number and email blank.</td>
+            <td>Place your name, email, phone, and LinkedIn URL in the main body top section.</td>
+          </tr>
+          <tr>
+            <td><strong>Skill Rating Bars &amp; Icons</strong></td>
+            <td>Star ratings (e.g., "Python: 4/5 stars") register as unreadable graphics or blank spaces.</td>
+            <td>List skills as plain, comma-separated text grouped by category.</td>
+          </tr>
+          <tr>
+            <td><strong>Creative Section Titles</strong></td>
+            <td>Headings like <em>"My Journey"</em> or <em>"Where I've Made Impact"</em> fail to map to standard work history fields.</td>
+            <td>Stick to standard headings: <strong>Summary, Skills, Experience, Projects, Education</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Image-Based PDFs</strong></td>
+            <td>Exporting a resume as a flattened image or screenshot leaves zero selectable text.</td>
+            <td>Export directly from Google Docs or Word as a standard text-based <code>.pdf</code> or <code>.docx</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. How to Align Keywords Without "Keyword Stuffing"</h2>
+      <p>
+        Once your layout is parseable, your next priority is matching the language of the job description. Recruiters rarely search for soft buzzwords like <em>"hardworking team player"</em>—they search for tools, methodologies, and deliverables.
+      </p>
+      <ul>
+        <li><strong>Mirror Exact Terminology:</strong> If the job posting asks for <em>"CI/CD pipelines"</em> and <em>"Kubernetes"</em>, include those exact terms in both your Skills section and inside your experience bullet points (provided you have genuinely worked with them).</li>
+        <li><strong>Include Both Acronyms and Full Forms:</strong> Write <code>Amazon Web Services (AWS)</code> or <code>Search Engine Optimization (SEO)</code> at least once so your resume matches whichever version a recruiter types into the search bar.</li>
+        <li><strong>Use the Action + Tool + Outcome Formula:</strong> Instead of writing <em>"Responsible for backend APIs,"</em> write <em>"Built RESTful APIs using Node.js and PostgreSQL, reducing average query latency by 35%."</em></li>
+      </ul>
+
+      <h2>4. The 30-Second Plain-Text Test You Can Run Right Now</h2>
+      <p>
+        Before submitting any resume, perform this simple check:
+      </p>
+      <ol style="padding-left: 20px; color: var(--text-secondary); margin-bottom: 18px;">
+        <li>Open your exported PDF resume on your computer.</li>
+        <li>Press <strong>Ctrl + A</strong> (Select All) and <strong>Ctrl + C</strong> (Copy).</li>
+        <li>Paste the text into a plain Notepad or TextEdit window.</li>
+      </ol>
+      <p>
+        If your sections appear in logical top-to-bottom order with clean bullet points and zero garbled characters, an ATS parser will read it accurately.
+      </p>
+
+      <!-- Conversion Box for Digital Product -->
+      <div class="inline-cta">
+        <div style="max-width: 580px;">
+          <span class="tag-pill">Ready-to-Use Templates</span>
+          <h3 style="margin: 10px 0 6px; font-size: 1.25rem;">Want a Pre-Tested Single-Column ATS Resume Layout?</h3>
+          <p style="margin-bottom: 0; font-size: 0.94rem;">
+            Grab <strong>The AI Job Search &amp; ATS Starter Kit</strong>—includes 3 recruiter-approved Google Docs/Word resume templates, 50+ AI tailoring prompts, and a job application tracker.
+          </p>
+        </div>
+        <a href="../index.html#starter-kit" class="btn-primary">View Starter Kit &rarr;</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="glass-panel footer-inner">
+      <div>&copy; 2026 HireLens AI. Built for smarter job searches.</div>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../privacy.html#affiliate-disclosure">Affiliate Disclosure</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById("themeToggle");
+    if (localStorage.getItem("hirelens-theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeToggle.textContent = "Light Glass";
+    }
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      document.documentElement.toggleAttribute("data-theme", !isDark);
+      localStorage.setItem("hirelens-theme", isDark ? "light" : "dark");
+      themeToggle.textContent = isDark ? "Dark Glass" : "Light Glass";
+    });
+  </script>
+</body>
+</html>
