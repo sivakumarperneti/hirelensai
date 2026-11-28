@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy &amp; Affiliate Disclosure — HireLens AI</title>
+  <meta name="description" content="Privacy Policy, Cookie Notice, and Affiliate Disclosure for HireLens AI." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="glass-panel nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot">HL</span>
+        <span>HireLens AI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#articles">Articles</a>
+        <a href="index.html#starter-kit">ATS Starter Kit</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html" class="active">Privacy &amp; Disclosure</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" type="button">Dark Glass</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="glass-panel page-card">
+      <span class="badge">Last Updated: November 2026</span>
+      <h1>Privacy Policy &amp; Affiliate Disclosure</h1>
+      <p>
+        At <strong>HireLens AI</strong> (accessible at <code>hirelensai.pages.dev</code>), visitor privacy and editorial transparency are core priorities. This document outlines how information is collected, used, and disclosed across our website.
+      </p>
+
+      <h2 id="affiliate-disclosure">1. Affiliate &amp; Digital Product Disclosure</h2>
+      <p>
+        Some articles on HireLens AI contain affiliate links to career software, AI productivity tools, or books. If you click an affiliate link and make a purchase, we may earn a small commission at <strong>no additional cost to you</strong>. We also offer our own downloadable templates and digital kits through third-party storefronts such as Topmate or Gumroad.
+      </p>
+
+      <h2>2. Advertising &amp; Cookies (Google AdSense)</h2>
+      <p>
+        We may display third-party advertisements (including Google AdSense) to keep our educational guides free. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites on the internet. Users may opt out of personalized advertising by visiting <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Google Ads Settings</a>.
+      </p>
+
+      <h2>3. Email Newsletter &amp; Analytics</h2>
+      <p>
+        If you voluntarily subscribe to our newsletter, your email address is used solely to deliver career guides, AI prompt updates, and product announcements. You can unsubscribe at any time using the link in any email. We may also use privacy-friendly web analytics to measure aggregate page views and improve site performance.
+      </p>
+
+      <h2>4. Career &amp; Educational Disclaimer</h2>
+      <p>
+        All articles, templates, and AI prompts on HireLens AI are provided for educational and informational purposes only and do not guarantee job placement or interview outcomes.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="glass-panel footer-inner">
+      <div>&copy; 2026 HireLens AI. Built for smarter job searches.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById("themeToggle");
+    if (localStorage.getItem("hirelens-theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeToggle.textContent = "Light Glass";
+    }
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      document.documentElement.toggleAttribute("data-theme", !isDark);
+      localStorage.setItem("hirelens-theme", isDark ? "light" : "dark");
+      themeToggle.textContent = isDark ? "Dark Glass" : "Light Glass";
+    });
+  </script>
+</body>
+</html>

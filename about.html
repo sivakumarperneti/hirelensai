@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — HireLens AI</title>
+  <meta name="description" content="Learn about HireLens AI—practical career guides, ATS resume insights, and AI job search workflows written from a real IT recruiter's perspective." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="glass-panel nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot">HL</span>
+        <span>HireLens AI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#articles">Articles</a>
+        <a href="index.html#starter-kit">ATS Starter Kit</a>
+        <a href="about.html" class="active">About</a>
+        <a href="privacy.html">Privacy &amp; Disclosure</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" type="button">Dark Glass</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="glass-panel page-card">
+      <span class="badge">Our Mission</span>
+      <h1>Bridging Real Recruitment Experience with Practical AI</h1>
+      <p>
+        <strong>HireLens AI</strong> was created to demystify how modern hiring actually works. Every day, qualified candidates get filtered out not because they lack skills, but because their resumes fail automated parsing or miss the keywords hiring teams search for.
+      </p>
+
+      <h2>Why Trust HireLens AI?</h2>
+      <p>
+        Unlike generic AI blogs written without hiring experience, every guide, checklist, and prompt framework on HireLens AI is grounded in hands-on IT talent acquisition—reviewing thousands of technical resumes, conducting L1 screening interviews, and coordinating directly with hiring managers.
+      </p>
+
+      <h2>What We Publish</h2>
+      <ul>
+        <li><strong>ATS &amp; Resume Engineering:</strong> Clean, parseable resume structures that pass automated screening and read clearly to human recruiters.</li>
+        <li><strong>AI Job Search Prompts:</strong> Ethical, high-signal ChatGPT and Claude prompts that help you tailor bullets and prepare interview examples without fabricating experience.</li>
+        <li><strong>LinkedIn &amp; Naukri Visibility:</strong> Practical optimization tips aligned with how recruiters run Boolean searches.</li>
+        <li><strong>Interview Frameworks:</strong> Clear structures for explaining technical projects, system trade-offs, and career transitions.</li>
+      </ul>
+
+      <h2>Contact &amp; Collaborations</h2>
+      <p>
+        Have a topic request or question about a template? Reach out anytime at
+        <a href="mailto:hello@hirelensai.pages.dev" style="color: var(--accent);">hello@hirelensai.pages.dev</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="glass-panel footer-inner">
+      <div>&copy; 2026 HireLens AI. Built for smarter job searches.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html#affiliate-disclosure">Affiliate Disclosure</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById("themeToggle");
+    if (localStorage.getItem("hirelens-theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeToggle.textContent = "Light Glass";
+    }
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      document.documentElement.toggleAttribute("data-theme", !isDark);
+      localStorage.setItem("hirelens-theme", isDark ? "light" : "dark");
+      themeToggle.textContent = isDark ? "Dark Glass" : "Light Glass";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HireLens AI — Recruiter-Backed AI Career & ATS Guides</title>
+  <meta name="description" content="Practical ATS resume tips, AI job search prompts, LinkedIn & Naukri optimization, and interview prep written from an IT recruiter's desk." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="glass-panel nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot">HL</span>
+        <span>HireLens AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="active">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#starter-kit">ATS Starter Kit</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy & Disclosure</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" type="button">Dark Glass</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="glass-panel hero-card">
+        <span class="badge">IT Recruiter Insights + AI Career Workflows</span>
+        <h1>Decode Hiring Filters &amp; Land Better Tech Offers Faster</h1>
+        <p>
+          Actionable guides on ATS resume formatting, copy-paste AI prompts, LinkedIn &amp; Naukri visibility, and structured interview prep—built from real hiring experience.
+        </p>
+        <!-- Replace action="#" with your free Kit / Beehiiv form URL later -->
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" class="glass-input" placeholder="Enter your email for free weekly prompts..." required />
+          <button type="submit" class="btn-primary">Join Free</button>
+        </form>
+        <p class="form-note" id="newsletterStatus">Zero spam. Unsubscribe in one click anytime.</p>
+      </div>
+    </section>
+
+    <!-- Category Filters & Search -->
+    <section id="articles" aria-label="Blog Articles">
+      <div class="controls-bar">
+        <div class="filter-pills" role="tablist">
+          <button class="pill-btn active" data-filter="all">All Guides</button>
+          <button class="pill-btn" data-filter="ats">ATS &amp; Resumes</button>
+          <button class="pill-btn" data-filter="prompts">AI Prompts</button>
+          <button class="pill-btn" data-filter="profiles">LinkedIn &amp; Naukri</button>
+          <button class="pill-btn" data-filter="interviews">Interview Prep</button>
+        </div>
+        <input type="search" id="searchInput" class="glass-input search-box" placeholder="Search guides (e.g., ATS, Naukri, STAR)..." />
+      </div>
+
+      <!-- Article Cards Grid -->
+      <div class="posts-grid" id="postsGrid">
+        <!-- Article 1 -->
+        <article class="glass-panel post-card" data-category="ats">
+          <div>
+            <div class="post-meta">
+              <span class="tag-pill">ATS &amp; Resumes</span>
+              <span>6 min read</span>
+            </div>
+            <h2><a href="posts/ats-resume-guide.html">How ATS Resume Scanners Actually Filter Resumes (And How to Fix Formatting Issues)</a></h2>
+            <p class="post-excerpt">
+              Learn why multi-column templates break parser extraction, how recruiters search keyword strings, and the clean single-column structure that passes screening.
+            </p>
+          </div>
+          <a href="posts/ats-resume-guide.html" class="read-more">Read Full Guide &rarr;</a>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="glass-panel post-card" data-category="prompts">
+          <div>
+            <div class="post-meta">
+              <span class="tag-pill">AI Prompts</span>
+              <span>8 min read</span>
+            </div>
+            <h2><a href="posts/ai-resume-prompts.html">25 ChatGPT &amp; Claude Prompts to Tailor Your Resume Without Sounding Robotic</a></h2>
+            <p class="post-excerpt">
+              Copy-paste prompt templates to align project bullets with a job description, quantify impact honestly, and remove generic AI buzzwords.
+            </p>
+          </div>
+          <a href="posts/ai-resume-prompts.html" class="read-more">Read Full Guide &rarr;</a>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="glass-panel post-card" data-category="profiles">
+          <div>
+            <div class="post-meta">
+              <span class="tag-pill">LinkedIn &amp; Naukri</span>
+              <span>7 min read</span>
+            </div>
+            <h2><a href="posts/linkedin-naukri-optimization.html">How Recruiters Search LinkedIn &amp; Naukri: Boolean Keywords &amp; Profile Fixes</a></h2>
+            <p class="post-excerpt">
+              Discover how headline keywords, active status signals, skill tags, and notice-period clarity move your profile to the top of recruiter search results.
+            </p>
+          </div>
+          <a href="posts/linkedin-naukri-optimization.html" class="read-more">Read Full Guide &rarr;</a>
+        </article>
+
+        <!-- Article 4 -->
+        <article class="glass-panel post-card" data-category="interviews">
+          <div>
+            <div class="post-meta">
+              <span class="tag-pill">Interview Prep</span>
+              <span>6 min read</span>
+            </div>
+            <h2><a href="posts/l1-interview-framework.html">L1 &amp; Technical Screening Prep: How to Explain Projects Clearly in 90 Seconds</a></h2>
+            <p class="post-excerpt">
+              A practical framework for answering "Walk me through your resume" and explaining system architecture, trade-offs, and ownership without rambling.
+            </p>
+          </div>
+          <a href="posts/l1-interview-framework.html" class="read-more">Read Full Guide &rarr;</a>
+        </article>
+
+        <!-- Article 5 -->
+        <article class="glass-panel post-card" data-category="prompts">
+          <div>
+            <div class="post-meta">
+              <span class="tag-pill">AI Prompts</span>
+              <span>9 min read</span>
+            </div>
+            <h2><a href="posts/best-ai-job-tools.html">Best AI Tools for Job Seekers: Recruiter-Tested Picks vs. Overhyped Apps</a></h2>
+            <p class="post-excerpt">
+              An honest breakdown of AI resume checkers, mock interview assistants, and application trackers—which free tools work and what to skip.
+            </p>
+          </div>
+          <a href="posts/best-ai-job-tools.html" class="read-more">Read Full Guide &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Digital Product Spotlight -->
+    <section id="starter-kit" class="glass-panel kit-banner">
+      <div>
+        <span class="badge">Digital Download &bull; Instant Access</span>
+        <h2>The AI Job Search &amp; ATS Starter Kit</h2>
+        <p style="color: var(--text-secondary); margin-top: 8px;">
+          Skip blank-page stress with recruiter-tested templates and structured AI workflows built for tech and corporate roles.
+        </p>
+        <ul class="kit-list">
+          <li>&#10003; 3 Single-Column ATS-Safe Resume Templates (Google Docs &amp; Word)</li>
+          <li>&#10003; 50+ Copy-Paste AI Prompts for Resume Tuning &amp; Cold Outreach</li>
+          <li>&#10003; Job Application &amp; Interview Follow-Up Tracker Sheet</li>
+          <li>&#10003; Pre-Submission Recruiter Red-Flag Checklist</li>
+        </ul>
+      </div>
+      <div class="kit-box">
+        <span class="tag-pill">Complete Bundle</span>
+        <div class="price-tag">&#8377;299 <span style="font-size: 0.95rem; font-weight: 500; color: var(--text-muted);">/ $7</span></div>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 18px;">
+          One-time purchase. Instant digital file delivery via Topmate / Gumroad.
+        </p>
+        <!-- Replace href="#" with your Topmate or Gumroad product link -->
+        <a href="#" class="btn-primary" style="width: 100%;">Get the Starter Kit &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer container">
+    <div class="glass-panel footer-inner">
+      <div>&copy; 2026 HireLens AI. Built for smarter job searches.</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html#affiliate-disclosure">Affiliate Disclosure</a>
+        <a href="mailto:hello@hirelensai.pages.dev">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Light / Dark Liquid Glass Theme Toggle
+    const themeToggle = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("hirelens-theme") || "light";
+    if (savedTheme === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeToggle.textContent = "Light Glass";
+    }
+
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      if (isDark) {
+        document.documentElement.removeAttribute("data-theme");
+        localStorage.setItem("hirelens-theme", "light");
+        themeToggle.textContent = "Dark Glass";
+      } else {
+        document.documentElement.setAttribute("data-theme", "dark");
+        localStorage.setItem("hirelens-theme", "dark");
+        themeToggle.textContent = "Light Glass";
+      }
+    });
+
+    // Category Filtering & Search
+    const filterBtns = document.querySelectorAll(".pill-btn");
+    const searchInput = document.getElementById("searchInput");
+    const cards = document.querySelectorAll(".post-card");
+    let activeCategory = "all";
+
+    function filterCards() {
+      const term = searchInput.value.toLowerCase().trim();
+      cards.forEach(card => {
+        const matchesCat = activeCategory === "all" || card.dataset.category === activeCategory;
+        const matchesText = card.textContent.toLowerCase().includes(term);
+        card.style.display = matchesCat && matchesText ? "flex" : "none";
+      });
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.filter;
+        filterCards();
+      });
+    });
+
+    searchInput.addEventListener("input", filterCards);
+
+    // Newsletter Demo Feedback
+    document.getElementById("newsletterForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("newsletterStatus").textContent =
+        "Thanks for subscribing! Connect your Beehiiv or Kit form action to capture emails live.";
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
