@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>25 ChatGPT &amp; Claude Prompts to Tailor Your Resume Without Sounding Robotic — HireLens AI</title>
+  <meta name="description" content="Copy-paste ChatGPT and Claude prompts written by an IT recruiter to tailor resume bullets, extract job description keywords, and quantify impact honestly." />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .article-header {
+      border-bottom: 1px solid var(--glass-border);
+      padding-bottom: 22px;
+      margin-bottom: 26px;
+    }
+    .article-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .callout-box {
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      margin: 24px 0;
+    }
+    .prompt-card {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      margin: 14px 0 20px;
+    }
+    .prompt-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .prompt-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      white-space: pre-wrap;
+    }
+    .copy-btn {
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--glass-border);
+      background: var(--glass-bg);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .copy-btn:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .inline-cta {
+      padding: 26px;
+      margin-top: 34px;
+      border-radius: var(--radius-md);
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .disclosure-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="glass-panel nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-dot">HL</span>
+        <span>HireLens AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#articles" class="active">Articles</a>
+        <a href="../index.html#starter-kit">ATS Starter Kit</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy &amp; Disclosure</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" type="button">Dark Glass</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="glass-panel page-card">
+      <p class="disclosure-note">
+        Transparency Note: Some links on this page may point to our own digital templates or recommended career tools at no extra cost to you.
+      </p>
+
+      <div class="article-header">
+        <div class="article-meta-row">
+          <span class="tag-pill">AI Prompts</span>
+          <span>Published Nov 2026</span>
+          <span>&bull;</span>
+          <span>8 min read</span>
+          <span>&bull;</span>
+          <span>By HireLens Editorial (IT Recruitment Desk)</span>
+        </div>
+        <h1>25 ChatGPT &amp; Claude Prompts to Tailor Your Resume Without Sounding Robotic</h1>
+        <p style="font-size: 1.08rem; color: var(--text-secondary); margin-bottom: 0;">
+          Recruiters spot default AI resumes in three seconds—they are packed with hollow filler like "spearheaded synergistic paradigms." Use these 25 structured prompts to align your real experience with any job description cleanly and honestly.
+        </p>
+      </div>
+
+      <div class="callout-box">
+        <strong>Golden Rule for AI Resume Editing:</strong> Never ask AI to invent skills or metrics you do not have. Always feed it your actual project notes and restrict it from adding fabricated claims.
+      </div>
+
+      <h2>Category 1: Job Description Keyword Extraction (Prompts 1–5)</h2>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>1. Extract Core Technical &amp; Domain Keywords</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Act as a senior technical recruiter. Analyze the job description below and categorize the top 15 keywords into: (1) Must-Have Hard Skills, (2) Tools/Platforms, and (3) Domain Responsibilities. Ignore generic soft skills. [Paste JD]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>2. Identify Missing Skill Gaps Honestly</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Compare my resume against this job description. List the exact required skills present in my resume, the skills I have under different names, and the genuine gaps I should prepare to address in interviews. Do not invent experience. [Paste Resume + JD]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>3. Match Exact Job Title &amp; Terminology</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Review my resume terminology against this job description. Suggest where I can replace internal company jargon with standard industry terms used in the posting while keeping facts 100% accurate. [Paste Resume + JD]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>4. Prioritize Top 5 Screening Criteria</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">If a hiring manager only has 15 seconds to screen candidates for this role, what are the top 5 non-negotiable qualifications they are looking for? [Paste JD]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>5. Generate a Clean Skills Matrix</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Organize my technical skills list into 4 clean, single-line categories (e.g., Languages, Frameworks, Cloud/DevOps, Databases) prioritized by relevance to this job description. [Paste Skills + JD]</div>
+      </div>
+
+      <h2>Category 2: Rewriting Experience Bullets with Impact (Prompts 6–12)</h2>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>6. Action + Tool + Outcome Rewrite</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Rewrite these 4 resume bullets using the formula: [Strong Action Verb] + [Specific Task/Tool] + [Measurable or Operational Outcome]. Keep each bullet under 25 words and avoid buzzwords like "spearheaded" or "delved." [Paste Bullets]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>7. Uncover Hidden Metrics (Interview-Style)</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Read my rough project summary below and ask me 5 specific questions that will help me quantify scale, speed, cost savings, or user impact without guessing numbers. [Paste Project Notes]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>8. Turn Daily Duties into Ownership Statements</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Convert these passive "Responsible for..." statements into active ownership bullets showing what I built, fixed, automated, or improved. Keep facts strictly grounded in my input. [Paste Duties]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>9. Tailor Top 3 Bullets for a Specific Role</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Reorder and refine the bullet points under my most recent job so the 3 most relevant achievements for this target role appear first. [Paste Role Experience + JD]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>10. Condense Wordy Two-Page Experience</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Trim this experience section by 30% without losing any technical keywords, tools, or measurable outcomes. Make every line crisp and scannable. [Paste Experience Section]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>11. Frame Cross-Functional Collaboration Clearly</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Rewrite this bullet to show how I collaborated with product, QA, or client stakeholders to ship a deliverable on schedule, using plain business language. [Paste Bullet]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>12. Highlight Bug Fixes, Reliability &amp; Performance</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Refine this technical maintenance note into a strong engineering bullet emphasizing system uptime, latency reduction, or production stability. [Paste Note]</div>
+      </div>
+
+      <h2>Category 3: Professional Summary &amp; Headline Tuning (Prompts 13–17)</h2>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>13. Write a 3-Line Recruiter-Ready Summary</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Write a 3-sentence resume summary for a [Role Title] with [X] years of experience in [Top 3 Skills]. Sentence 1: Core expertise. Sentence 2: Biggest proven impact. Sentence 3: Target domain focus. No clichés. [Paste Resume]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>14. Career Transition Summary Framing</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">I am transitioning from [Current Role] to [Target Role]. Write a concise 3-line summary connecting my transferable skills in [Skills] to the requirements in this job description. [Paste JD]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>15. Fresher / Entry-Level Project Summary</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Write a sharp 2-sentence summary for a recent graduate applying for [Target Role], highlighting hands-on internships, academic projects, and core stack in [Technologies]. [Paste Details]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>16. Generate 5 Searchable Resume Headlines</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Create 5 one-line resume headlines for this target role that combine my primary job title, core tech stack, and domain specialization. [Paste Resume + JD]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>17. De-Fluff an Existing Summary</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Remove every subjective adjective (e.g., "results-driven," "passionate," "dynamic") from my summary below and replace them with concrete skills and facts from my resume. [Paste Summary + Resume]</div>
+      </div>
+
+      <h2>Category 4: Cover Letters &amp; Recruiter Outreach (Prompts 18–22)</h2>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>18. Short 150-Word Cover Letter</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Write a concise 150-word cover letter for this role. Paragraph 1: Why this company/role. Paragraph 2: Two matching achievements from my resume. Paragraph 3: Direct call to action. Conversational, confident tone. [Paste Resume + JD]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>19. LinkedIn Connection Note to a Recruiter</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Draft a polite, under-280-character LinkedIn connection request to an IT recruiter hiring for [Role Title], mentioning my [X] years in [Key Skill] and availability.</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>20. Direct Application Email Pitch</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Write a 4-sentence email to a hiring manager attaching my resume for [Role Title]. Include a clear subject line with my role, experience, and primary tech stack. [Paste Key Highlights]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>21. Polite Follow-Up After Applying</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Write a brief, non-pushy 3-sentence follow-up message to send 5 business days after submitting my application for [Role Title], reiterating one relevant project match.</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>22. Referral Request Message to a Peer</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Write a respectful message asking a connection at [Company] for an employee referral for [Job ID/Title], making it easy for them with 2 bullet points summarizing my fit.</div>
+      </div>
+
+      <h2>Category 5: Final Recruiter Audit Before Submitting (Prompts 23–25)</h2>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>23. Spot Red Flags &amp; Unexplained Gaps</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Act as a strict hiring manager reviewing my resume before an L1 interview. Point out any unclear job titles, date overlaps, unexplained gaps, or vague claims I might be questioned on. [Paste Resume]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>24. Eliminate Overused AI Words</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Scan my entire resume for overused AI clichés (such as delve, tapestry, foster, spearhead, leverage, cutting-edge, testament) and replace each with plain, natural verbs. [Paste Resume]</div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-title"><span>25. Predict Top 5 Interview Questions from My Resume</span><button class="copy-btn" onclick="copyPrompt(this)">Copy</button></div>
+        <div class="prompt-text">Based strictly on the projects and skills listed in my tailored resume, list the 5 toughest technical or behavioral follow-up questions a recruiter or tech lead will likely ask me. [Paste Resume]</div>
+      </div>
+
+      <div class="inline-cta">
+        <div style="max-width: 580px;">
+          <span class="tag-pill">Save Hours Every Week</span>
+          <h3 style="margin: 10px 0 6px; font-size: 1.25rem;">Want All 50+ Prompts + 3 ATS Resume Templates in One Kit?</h3>
+          <p style="margin-bottom: 0; font-size: 0.94rem;">
+            Get <strong>The AI Job Search &amp; ATS Starter Kit</strong>—ready-to-use Google Docs/Word templates, expanded prompt workflows, and an application tracker.
+          </p>
+        </div>
+        <a href="../index.html#starter-kit" class="btn-primary">View Starter Kit &rarr;</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="glass-panel footer-inner">
+      <div>&copy; 2026 HireLens AI. Built for smarter job searches.</div>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../privacy.html#affiliate-disclosure">Affiliate Disclosure</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById("themeToggle");
+    if (localStorage.getItem("hirelens-theme") === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeToggle.textContent = "Light Glass";
+    }
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      document.documentElement.toggleAttribute("data-theme", !isDark);
+      localStorage.setItem("hirelens-theme", isDark ? "light" : "dark");
+      themeToggle.textContent = isDark ? "Dark Glass" : "Light Glass";
+    });
+
+    function copyPrompt(btn) {
+      const text = btn.closest(".prompt-card").querySelector(".prompt-text").textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = orig; }, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
