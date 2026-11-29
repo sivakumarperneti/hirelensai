@@ -44,8 +44,8 @@
           Actionable guides on ATS resume formatting, copy-paste AI prompts, LinkedIn &amp; Naukri visibility, and structured interview prep—built from real hiring experience.
         </p>
         <!-- Replace action="#" with your free Kit / Beehiiv form URL later -->
-        <form class="newsletter-form" id="newsletterForm">
-          <input type="email" class="glass-input" placeholder="Enter your email for free weekly prompts..." required />
+        <form class="newsletter-form" id="newsletterForm" action="https://app.kit.com/forms/10258338/subscriptions" method="POST" target="_blank">
+          <input type="email" name="email_address" class="glass-input" placeholder="Enter your email for free weekly prompts..." required />
           <button type="submit" class="btn-primary">Join Free</button>
         </form>
         <p class="form-note" id="newsletterStatus">Zero spam. Unsubscribe in one click anytime.</p>
@@ -232,13 +232,6 @@
 
     searchInput.addEventListener("input", filterCards);
 
-    // Newsletter Demo Feedback
-    document.getElementById("newsletterForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      document.getElementById("newsletterStatus").textContent =
-        "Thanks for subscribing! Connect your Beehiiv or Kit form action to capture emails live.";
-      e.target.reset();
-    });
   </script>
 </body>
 </html>
