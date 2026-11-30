@@ -532,7 +532,7 @@ body {
   color: var(--accent);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 640px) {
   .nav-inner {
     border-radius: var(--radius-lg);
     flex-direction: column;
