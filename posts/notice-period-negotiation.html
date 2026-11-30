@@ -17,13 +17,20 @@
     <div class="orb orb-3"></div>
   </div>
 
+  <!-- Navigation -->
   <header class="navbar">
     <div class="glass-panel nav-inner">
-      <a href="../index.html" class="brand">HireLens AI</a>
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">HL</span>
+        <span>HireLens AI</span>
+      </a>
       <nav class="nav-links">
         <a href="../index.html">Home</a>
         <a href="../index.html#articles">Articles</a>
-        <a href="../index.html#starter-kit-showcase">Starter Kit</a>
+        <a href="../index.html#starter-kit-showcase">ATS Starter Kit</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy &amp; Disclosure</a>
+        <button id="themeToggle" class="theme-btn" type="button">Dark Glass</button>
       </nav>
     </div>
   </header>
@@ -53,7 +60,7 @@
       <div class="glass-panel" style="margin: 2rem 0; padding: 1.5rem; border-radius: 18px; border: 1px solid rgba(56, 189, 248, 0.35);">
         <h3 style="margin: 0 0 0.5rem 0;">Want Word-for-Word Scripts for Notice Period &amp; CTC Calls?</h3>
         <p style="margin: 0 0 1rem 0; opacity: 0.9;">Our ₹299 Starter Kit includes the <strong>Recruiter Insider Scripts Playbook</strong>, 3 editable ATS resume templates, 50 AI prompts, and a 2-tab Excel job tracker.</p>
-        <a href="https://topmate.io/shiva_perneti/2432473" target="_blank" rel="noopener" class="btn-primary" style="display: inline-block; text-decoration: none;">Get the Starter Kit — ₹299 →</a>
+        <a href="https://topmate.io/shiva_perneti/2432473" target="_blank" rel="noopener" class="btn-primary" style="display: inline-block; text-decoration: none;">Get the Starter Kit — ₹299 &rarr;</a>
       </div>
 
       <div class="glass-panel" style="margin-top: 2rem; padding: 1.25rem 1.5rem; border-radius: 16px;">
@@ -66,11 +73,37 @@
     <div class="glass-panel footer-inner">
       <div>&copy; 2026 HireLens AI. Built for smarter job searches.</div>
       <div class="footer-links">
-        <a href="../index.html">Home</a>
         <a href="../about.html">About</a>
         <a href="../privacy.html">Privacy Policy</a>
+        <a href="../privacy.html#affiliate-disclosure">Affiliate Disclosure</a>
+        <a href="mailto:hello@hirelensai.pages.dev">Contact</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    // Light / Dark Liquid Glass Theme Toggle
+    const themeToggle = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("hirelens-theme") || "dark";
+    if (savedTheme === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeToggle.textContent = "Light Glass";
+    } else {
+      themeToggle.textContent = "Dark Glass";
+    }
+
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      if (isDark) {
+        document.documentElement.removeAttribute("data-theme");
+        localStorage.setItem("hirelens-theme", "light");
+        themeToggle.textContent = "Dark Glass";
+      } else {
+        document.documentElement.setAttribute("data-theme", "dark");
+        localStorage.setItem("hirelens-theme", "dark");
+        themeToggle.textContent = "Light Glass";
+      }
+    });
+  </script>
 </body>
 </html>
