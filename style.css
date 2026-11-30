@@ -71,7 +71,7 @@ body {
 
 /* Ambient Liquid Orbs */
 .ambient-bg {
-  position: fixed;
+  position: static;
   inset: 0;
   z-index: -1;
   overflow: hidden;
@@ -134,9 +134,9 @@ body {
   padding: 0 20px;
 }
 
-/* Sticky Navbar */
+/* Static Navbar */
 .navbar {
-  position: sticky;
+  position: static;
   top: 16px;
   z-index: 100;
   margin: 16px auto 0;
