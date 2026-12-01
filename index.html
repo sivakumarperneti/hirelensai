@@ -21,6 +21,11 @@
     [data-theme="amber"] { --bg-base:#fff8e7; --bg-mesh-1:rgba(245,158,11,.22); --bg-mesh-2:rgba(234,179,8,.18); --bg-mesh-3:rgba(249,115,22,.14); --glass-bg:rgba(255,255,255,.66); --glass-bg-hover:rgba(255,255,255,.86); --glass-border:rgba(252,211,77,.55); --glass-highlight:rgba(255,255,255,.96); --glass-shadow:0 12px 40px -10px rgba(161,98,7,.16); --text-primary:#33240d; --text-secondary:#675332; --text-muted:#88734d; --accent:#b45309; --accent-hover:#92400e; --accent-soft:rgba(180,83,9,.13); --pill-bg:rgba(255,255,255,.72); }
     [data-theme="mint"] { --bg-base:#e9faf5; --bg-mesh-1:rgba(20,184,166,.21); --bg-mesh-2:rgba(52,211,153,.18); --bg-mesh-3:rgba(6,182,212,.15); --glass-bg:rgba(255,255,255,.64); --glass-bg-hover:rgba(255,255,255,.84); --glass-border:rgba(110,231,183,.55); --glass-highlight:rgba(255,255,255,.96); --glass-shadow:0 12px 40px -10px rgba(15,118,110,.16); --text-primary:#12302b; --text-secondary:#3e615b; --text-muted:#62817a; --accent:#0f766e; --accent-hover:#115e59; --accent-soft:rgba(15,118,110,.13); --pill-bg:rgba(255,255,255,.7); }
     [data-theme="dark"] { --bg-base:#070b14; --bg-mesh-1:rgba(99,102,241,.24); --bg-mesh-2:rgba(6,182,212,.18); --bg-mesh-3:rgba(168,85,247,.16); --glass-bg:rgba(17,25,40,.58); --glass-bg-hover:rgba(24,35,56,.76); --glass-border:rgba(255,255,255,.14); --glass-highlight:rgba(255,255,255,.26); --glass-shadow:0 18px 48px -12px rgba(0,0,0,.55); --text-primary:#f8fafc; --text-secondary:#cbd5e1; --text-muted:#94a3b8; --accent:#818cf8; --accent-hover:#a5b4fc; --accent-soft:rgba(129,140,248,.16); --pill-bg:rgba(30,41,59,.65); }
+    .theme-picker { display:flex; align-items:center; gap:6px; }
+    .theme-picker label { color:var(--text-muted); font-size:.72rem; font-weight:600; }
+    .theme-select { width:104px; min-height:32px; padding:4px 24px 4px 9px; border:1px solid var(--glass-border); border-radius:10px; background:var(--pill-bg); color:var(--text-secondary); font:inherit; font-size:.78rem; cursor:pointer; }
+    .theme-select:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+    @media (max-width:640px) { .theme-picker { justify-content:center; } .theme-select { min-height:36px; } }
   </style>
 </head>
 <body>
@@ -28,7 +33,7 @@
   <header class="navbar"><div class="glass-panel nav-inner">
     <a href="index.html" class="brand"><span class="brand-dot">HL</span><span>HireLens AI</span></a>
     <nav class="nav-links" aria-label="Primary"><a href="index.html" class="active">Home</a><a href="#articles">Articles</a><a href="#starter-kit">ATS Starter Kit</a><a href="about.html">About</a><a href="privacy.html">Privacy &amp; Disclosure</a></nav>
-    <div class="nav-actions"><button id="themeToggle" class="theme-btn" type="button" aria-label="Change website theme">Theme: Light</button></div>
+    <div class="nav-actions theme-picker"><label for="themeSelect">Theme</label><select id="themeSelect" class="theme-select" aria-label="Choose color theme"><option value="light">Light</option><option value="dark">Dark</option><option value="ocean">Ocean</option><option value="forest">Forest</option><option value="sunset">Sunset</option><option value="rose">Rose</option><option value="lavender">Lavender</option><option value="midnight">Midnight</option><option value="amber">Amber</option><option value="mint">Mint</option></select></div>
   </div></header>
   <main class="container">
     <section class="hero"><div class="glass-panel hero-card"><span class="badge">IT Recruiter Insights + AI Career Workflows</span><h1>Decode Hiring Filters &amp; Land Better Tech Offers Faster</h1><p>Actionable guides on ATS resume formatting, copy-paste AI prompts, LinkedIn &amp; Naukri visibility, and structured interview prep—built from real hiring experience.</p>
@@ -53,21 +58,18 @@
   </section>
   <footer class="site-footer container"><div class="glass-panel footer-inner"><div>&copy; 2026 HireLens AI. Built for smarter job searches.</div><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="privacy.html#affiliate-disclosure">Affiliate Disclosure</a><a href="mailto:hello@hirelensai.pages.dev">Contact</a></div></div></footer>
   <script>
-    const themeToggle = document.getElementById("themeToggle");
+    const themeSelect = document.getElementById("themeSelect");
     const themes = ["light", "dark", "ocean", "forest", "sunset", "rose", "lavender", "midnight", "amber", "mint"];
-    const themeNames = { light:"Light", dark:"Dark", ocean:"Ocean", forest:"Forest", sunset:"Sunset", rose:"Rose", lavender:"Lavender", midnight:"Midnight", amber:"Amber", mint:"Mint" };
-    let currentTheme = localStorage.getItem("hirelens-theme") || "light";
-    if (!themes.includes(currentTheme)) currentTheme = "light";
+    let savedTheme = localStorage.getItem("hirelens-theme") || "light";
+    if (!themes.includes(savedTheme)) savedTheme = "light";
     function applyTheme(theme) {
-      currentTheme = theme;
       if (theme === "light") document.documentElement.removeAttribute("data-theme");
       else document.documentElement.setAttribute("data-theme", theme);
-      themeToggle.textContent = `Theme: ${themeNames[theme]}`;
-      themeToggle.setAttribute("aria-label", `Current theme: ${themeNames[theme]}. Click to change theme.`);
+      themeSelect.value = theme;
       localStorage.setItem("hirelens-theme", theme);
     }
-    applyTheme(currentTheme);
-    themeToggle.addEventListener("click", () => applyTheme(themes[(themes.indexOf(currentTheme) + 1) % themes.length]));
+    applyTheme(savedTheme);
+    themeSelect.addEventListener("change", event => applyTheme(event.target.value));
     const filterBtns = document.querySelectorAll(".pill-btn");
     const searchInput = document.getElementById("searchInput");
     const cards = document.querySelectorAll(".post-card");
