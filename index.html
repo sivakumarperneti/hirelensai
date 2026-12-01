@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>HireLens AI — Recruiter-Backed AI Career &amp; ATS Guides</title>
   <meta name="description" content="Practical ATS resume tips, AI job search prompts, LinkedIn &amp; Naukri optimization, and interview prep written from an IT recruiter's desk." />
   <link rel="stylesheet" href="style.css" />
@@ -12,7 +12,6 @@
   <meta property="og:image" content="https://hirelensai.pages.dev/og-cover.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <style>
-    /* Nine alternate palettes plus the original light palette (10 themes total). */
     [data-theme="ocean"] { --bg-base:#e8f5fb; --bg-mesh-1:rgba(14,165,233,.24); --bg-mesh-2:rgba(20,184,166,.20); --bg-mesh-3:rgba(59,130,246,.16); --glass-bg:rgba(255,255,255,.62); --glass-bg-hover:rgba(255,255,255,.82); --glass-border:rgba(125,211,252,.55); --glass-highlight:rgba(255,255,255,.96); --glass-shadow:0 12px 40px -10px rgba(14,116,144,.18); --text-primary:#0c2438; --text-secondary:#35556b; --text-muted:#58758a; --accent:#0284c7; --accent-hover:#0369a1; --accent-soft:rgba(2,132,199,.13); --pill-bg:rgba(255,255,255,.68); }
     [data-theme="forest"] { --bg-base:#edf5ee; --bg-mesh-1:rgba(34,197,94,.20); --bg-mesh-2:rgba(16,185,129,.19); --bg-mesh-3:rgba(132,204,22,.15); --glass-bg:rgba(255,255,255,.62); --glass-bg-hover:rgba(255,255,255,.82); --glass-border:rgba(134,197,151,.55); --glass-highlight:rgba(255,255,255,.96); --glass-shadow:0 12px 40px -10px rgba(22,101,52,.16); --text-primary:#14291c; --text-secondary:#46604d; --text-muted:#667c6b; --accent:#15803d; --accent-hover:#166534; --accent-soft:rgba(21,128,61,.13); --pill-bg:rgba(255,255,255,.68); }
     [data-theme="sunset"] { --bg-base:#fff2e8; --bg-mesh-1:rgba(249,115,22,.21); --bg-mesh-2:rgba(244,63,94,.16); --bg-mesh-3:rgba(251,191,36,.19); --glass-bg:rgba(255,255,255,.64); --glass-bg-hover:rgba(255,255,255,.84); --glass-border:rgba(253,186,116,.55); --glass-highlight:rgba(255,255,255,.96); --glass-shadow:0 12px 40px -10px rgba(194,65,12,.16); --text-primary:#351c16; --text-secondary:#68473c; --text-muted:#88695c; --accent:#ea580c; --accent-hover:#c2410c; --accent-soft:rgba(234,88,12,.13); --pill-bg:rgba(255,255,255,.7); }
@@ -26,74 +25,39 @@
 </head>
 <body>
   <div class="ambient-bg"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
-
-  <header class="navbar">
-    <div class="glass-panel nav-inner">
-      <a href="index.html" class="brand"><span class="brand-dot">HL</span><span>HireLens AI</span></a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="index.html" class="active">Home</a><a href="#articles">Articles</a><a href="#starter-kit">ATS Starter Kit</a><a href="about.html">About</a><a href="privacy.html">Privacy &amp; Disclosure</a>
-      </nav>
-      <div class="nav-actions"><button id="themeToggle" class="theme-btn" type="button" aria-label="Change website theme">Theme: Light</button></div>
-    </div>
-  </header>
-
+  <header class="navbar"><div class="glass-panel nav-inner">
+    <a href="index.html" class="brand"><span class="brand-dot">HL</span><span>HireLens AI</span></a>
+    <nav class="nav-links" aria-label="Primary"><a href="index.html" class="active">Home</a><a href="#articles">Articles</a><a href="#starter-kit">ATS Starter Kit</a><a href="about.html">About</a><a href="privacy.html">Privacy &amp; Disclosure</a></nav>
+    <div class="nav-actions"><button id="themeToggle" class="theme-btn" type="button" aria-label="Change website theme">Theme: Light</button></div>
+  </div></header>
   <main class="container">
-    <section class="hero"><div class="glass-panel hero-card">
-      <span class="badge">IT Recruiter Insights + AI Career Workflows</span>
-      <h1>Decode Hiring Filters &amp; Land Better Tech Offers Faster</h1>
-      <p>Actionable guides on ATS resume formatting, copy-paste AI prompts, LinkedIn &amp; Naukri visibility, and structured interview prep—built from real hiring experience.</p>
-      <form class="newsletter-form" id="newsletterForm" action="https://app.kit.com/forms/10258338/subscriptions" method="POST" target="_blank">
-        <input type="email" name="email_address" class="glass-input" placeholder="Enter your email address..." required />
-        <button type="submit" class="btn-primary">Get Free Checklist &rarr;</button>
-      </form>
+    <section class="hero"><div class="glass-panel hero-card"><span class="badge">IT Recruiter Insights + AI Career Workflows</span><h1>Decode Hiring Filters &amp; Land Better Tech Offers Faster</h1><p>Actionable guides on ATS resume formatting, copy-paste AI prompts, LinkedIn &amp; Naukri visibility, and structured interview prep—built from real hiring experience.</p>
+      <form class="newsletter-form" id="newsletterForm" action="https://app.kit.com/forms/10258338/subscriptions" method="POST" target="_blank"><input type="email" name="email_address" class="glass-input" placeholder="Enter your email address..." required /><button type="submit" class="btn-primary">Get Free Checklist &rarr;</button></form>
       <p class="form-note" id="newsletterStatus">Includes the Free 1-Page ATS &amp; 90-Day Notice Checklist + Weekly recruiter notes. Unsubscribe anytime.</p>
     </div></section>
-
-    <section id="articles" aria-label="Blog Articles">
-      <div class="controls-bar"><div class="filter-pills" role="tablist">
-        <button class="pill-btn active" data-filter="all">All Guides</button><button class="pill-btn" data-filter="ats">ATS &amp; Resumes</button><button class="pill-btn" data-filter="prompts">AI Prompts</button><button class="pill-btn" data-filter="profiles">LinkedIn &amp; Naukri</button><button class="pill-btn" data-filter="interviews">Interview Prep</button>
-      </div><input type="search" id="searchInput" class="glass-input search-box" placeholder="Search guides (e.g., ATS, Naukri, STAR)..." /></div>
-      <div class="posts-grid" id="postsGrid">
-        <article class="glass-panel post-card" data-category="ats"><div><div class="post-meta"><span class="tag-pill">ATS &amp; Resumes</span><span>6 min read</span></div><h2><a href="posts/ats-resume-guide.html">How ATS Resume Scanners Actually Filter Resumes (And How to Fix Formatting Issues)</a></h2><p class="post-excerpt">Learn why multi-column templates break parser extraction, how recruiters search keyword strings, and the clean single-column structure that passes screening.</p></div><a href="posts/ats-resume-guide.html" class="read-more">Read Full Guide &rarr;</a></article>
-        <article class="glass-panel post-card" data-category="prompts"><div><div class="post-meta"><span class="tag-pill">AI Prompts</span><span>8 min read</span></div><h2><a href="posts/ai-resume-prompts.html">25 ChatGPT &amp; Claude Prompts to Tailor Your Resume Without Sounding Robotic</a></h2><p class="post-excerpt">Copy-paste prompt templates to align project bullets with a job description, quantify impact honestly, and remove generic AI buzzwords.</p></div><a href="posts/ai-resume-prompts.html" class="read-more">Read Full Guide &rarr;</a></article>
-        <article class="glass-panel post-card" data-category="profiles"><div><div class="post-meta"><span class="tag-pill">LinkedIn &amp; Naukri</span><span>7 min read</span></div><h2><a href="posts/linkedin-naukri-optimization.html">How Recruiters Search LinkedIn &amp; Naukri: Boolean Keywords &amp; Profile Fixes</a></h2><p class="post-excerpt">Discover how headline keywords, active status signals, skill tags, and notice-period clarity move your profile to the top of recruiter search results.</p></div><a href="posts/linkedin-naukri-optimization.html" class="read-more">Read Full Guide &rarr;</a></article>
-        <article class="glass-panel post-card" data-category="interviews"><div><div class="post-meta"><span class="tag-pill">Interview Prep</span><span>6 min read</span></div><h2><a href="posts/l1-interview-framework.html">L1 &amp; Technical Screening Prep: How to Explain Projects Clearly in 90 Seconds</a></h2><p class="post-excerpt">A practical framework for answering “Walk me through your resume” and explaining system architecture, trade-offs, and ownership without rambling.</p></div><a href="posts/l1-interview-framework.html" class="read-more">Read Full Guide &rarr;</a></article>
-        <article class="glass-panel post-card" data-category="prompts"><div><div class="post-meta"><span class="tag-pill">AI Prompts</span><span>9 min read</span></div><h2><a href="posts/best-ai-job-tools.html">Best AI Tools for Job Seekers: Recruiter-Tested Picks vs. Overhyped Apps</a></h2><p class="post-excerpt">An honest breakdown of AI resume checkers, mock interview assistants, and application trackers—which free tools work and what to skip.</p></div><a href="posts/best-ai-job-tools.html" class="read-more">Read Full Guide &rarr;</a></article>
-        <article class="glass-panel post-card" data-category="interviews"><div><div class="post-meta"><span class="tag-pill">Interviews</span><span>7 min read</span></div><h2><a href="posts/notice-period-negotiation.html">How to Negotiate a 90-Day Notice Period Without Losing the Offer</a></h2><p class="post-excerpt">Practical recruiter-side advice on handling a 90-day notice period in Indian IT hiring, buyout vs. leave adjustment, and realistic joining timelines.</p></div><a href="posts/notice-period-negotiation.html" class="read-more">Read Full Guide &rarr;</a></article>
-      </div>
-    </section>
-
-    <section id="starter-kit" class="glass-panel kit-banner"><div>
-      <span class="badge">Digital Download &bull; Instant Access</span><h2>The AI Job Search &amp; ATS Starter Kit</h2>
-      <p style="color:var(--text-secondary);margin-top:8px">Skip blank-page stress with recruiter-tested templates and structured AI workflows built for tech and corporate roles.</p>
-      <ul class="kit-list"><li>&#10003; 3 Single-Column ATS-Safe Resume Templates (Google Docs &amp; Word)</li><li>&#10003; 50+ Copy-Paste AI Prompts for Resume Tuning &amp; Cold Outreach</li><li>&#10003; Job Application &amp; Interview Follow-Up Tracker Sheet</li><li>&#10003; Pre-Submission Recruiter Red-Flag Checklist</li></ul>
-    </div><div class="kit-box"><span class="tag-pill">Complete Bundle</span><div class="price-tag">&#8377;299</div><p style="font-size:.88rem;color:var(--text-secondary);margin-bottom:18px">One-time purchase. Instant digital file delivery via Topmate / Gumroad.</p><a href="https://topmate.io/shiva_perneti/2432473" class="btn-primary" style="width:100%">Get the Starter Kit &rarr;</a></div></section>
+    <section id="articles" aria-label="Blog Articles"><div class="controls-bar"><div class="filter-pills" role="tablist">
+      <button class="pill-btn active" data-filter="all">All Guides</button><button class="pill-btn" data-filter="ats">ATS &amp; Resumes</button><button class="pill-btn" data-filter="prompts">AI Prompts</button><button class="pill-btn" data-filter="profiles">LinkedIn &amp; Naukri</button><button class="pill-btn" data-filter="interviews">Interview Prep</button>
+    </div><input type="search" id="searchInput" class="glass-input search-box" placeholder="Search guides (e.g., ATS, Naukri, STAR)..." /></div>
+    <div class="posts-grid" id="postsGrid">
+      <article class="glass-panel post-card" data-category="ats"><div><div class="post-meta"><span class="tag-pill">ATS &amp; Resumes</span><span>6 min read</span></div><h2><a href="posts/ats-resume-guide.html">How ATS Resume Scanners Actually Filter Resumes (And How to Fix Formatting Issues)</a></h2><p class="post-excerpt">Learn why multi-column templates break parser extraction, how recruiters search keyword strings, and the clean single-column structure that passes screening.</p></div><a href="posts/ats-resume-guide.html" class="read-more">Read Full Guide &rarr;</a></article>
+      <article class="glass-panel post-card" data-category="prompts"><div><div class="post-meta"><span class="tag-pill">AI Prompts</span><span>8 min read</span></div><h2><a href="posts/ai-resume-prompts.html">25 ChatGPT &amp; Claude Prompts to Tailor Your Resume Without Sounding Robotic</a></h2><p class="post-excerpt">Copy-paste prompt templates to align project bullets with a job description, quantify impact honestly, and remove generic AI buzzwords.</p></div><a href="posts/ai-resume-prompts.html" class="read-more">Read Full Guide &rarr;</a></article>
+      <article class="glass-panel post-card" data-category="profiles"><div><div class="post-meta"><span class="tag-pill">LinkedIn &amp; Naukri</span><span>7 min read</span></div><h2><a href="posts/linkedin-naukri-optimization.html">How Recruiters Search LinkedIn &amp; Naukri: Boolean Keywords &amp; Profile Fixes</a></h2><p class="post-excerpt">Discover how headline keywords, active status signals, skill tags, and notice-period clarity move your profile to the top of recruiter search results.</p></div><a href="posts/linkedin-naukri-optimization.html" class="read-more">Read Full Guide &rarr;</a></article>
+      <article class="glass-panel post-card" data-category="interviews"><div><div class="post-meta"><span class="tag-pill">Interview Prep</span><span>6 min read</span></div><h2><a href="posts/l1-interview-framework.html">L1 &amp; Technical Screening Prep: How to Explain Projects Clearly in 90 Seconds</a></h2><p class="post-excerpt">A practical framework for answering “Walk me through your resume” and explaining system architecture, trade-offs, and ownership without rambling.</p></div><a href="posts/l1-interview-framework.html" class="read-more">Read Full Guide &rarr;</a></article>
+      <article class="glass-panel post-card" data-category="prompts"><div><div class="post-meta"><span class="tag-pill">AI Prompts</span><span>9 min read</span></div><h2><a href="posts/best-ai-job-tools.html">Best AI Tools for Job Seekers: Recruiter-Tested Picks vs. Overhyped Apps</a></h2><p class="post-excerpt">An honest breakdown of AI resume checkers, mock interview assistants, and application trackers—which free tools work and what to skip.</p></div><a href="posts/best-ai-job-tools.html" class="read-more">Read Full Guide &rarr;</a></article>
+      <article class="glass-panel post-card" data-category="interviews"><div><div class="post-meta"><span class="tag-pill">Interviews</span><span>7 min read</span></div><h2><a href="posts/notice-period-negotiation.html">How to Negotiate a 90-Day Notice Period Without Losing the Offer</a></h2><p class="post-excerpt">Practical recruiter-side advice on handling a 90-day notice period in Indian IT hiring, buyout vs. leave adjustment, and realistic joining timelines.</p></div><a href="posts/notice-period-negotiation.html" class="read-more">Read Full Guide &rarr;</a></article>
+    </div></section>
+    <section id="starter-kit" class="glass-panel kit-banner"><div><span class="badge">Digital Download &bull; Instant Access</span><h2>The AI Job Search &amp; ATS Starter Kit</h2><p style="color:var(--text-secondary);margin-top:8px">Skip blank-page stress with recruiter-tested templates and structured AI workflows built for tech and corporate roles.</p><ul class="kit-list"><li>&#10003; 3 Single-Column ATS-Safe Resume Templates (Google Docs &amp; Word)</li><li>&#10003; 50+ Copy-Paste AI Prompts for Resume Tuning &amp; Cold Outreach</li><li>&#10003; Job Application &amp; Interview Follow-Up Tracker Sheet</li><li>&#10003; Pre-Submission Recruiter Red-Flag Checklist</li></ul></div><div class="kit-box"><span class="tag-pill">Complete Bundle</span><div class="price-tag">&#8377;299</div><p style="font-size:.88rem;color:var(--text-secondary);margin-bottom:18px">One-time purchase. Instant digital file delivery via Topmate / Gumroad.</p><a href="https://topmate.io/shiva_perneti/2432473" class="btn-primary" style="width:100%">Get the Starter Kit &rarr;</a></div></section>
   </main>
-
-  <section id="starter-kit-showcase" style="max-width:1040px;margin:3rem auto;padding:0 1.25rem">
-    <div class="glass-panel" style="display:flex;flex-wrap:wrap;gap:2rem;align-items:center;padding:2rem;border-radius:24px;margin-bottom:2rem">
-      <div style="flex:1 1 320px"><img src="/starter-kit-preview.png" alt="The AI Job Search &amp; ATS Starter Kit Bundle Preview" style="width:100%;border-radius:16px;border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 30px rgba(0,0,0,.25)" /></div>
-      <div style="flex:1 1 360px"><span class="tag-pill">COMPLETE BUNDLE • INSTANT DOWNLOAD</span><h2 style="font-size:1.65rem;margin:.75rem 0">The AI Job Search &amp; ATS Starter Kit (₹299)</h2><p style="opacity:.88;line-height:1.6;margin-bottom:1rem">Everything you need to pass ATS filters, customize applications in minutes, and negotiate offers with confidence:</p>
-        <ul style="list-style:none;padding:0;margin:0 0 1.5rem;line-height:1.8"><li>✓ <strong>3 Editable Resume Templates (.DOCX + .PDF)</strong> — Tech, Fresher &amp; Corporate/Operations</li><li>✓ <strong>50 Copy-Paste AI Prompts Playbook (.PDF)</strong> — JD keywords, bullets &amp; L1 prep</li><li>✓ <strong>Recruiter Insider Scripts (.PDF)</strong> — 90-day notice period &amp; CTC negotiation</li><li>✓ <strong>2-Tab Excel Job &amp; Referral Tracker (.XLSX)</strong> — Automated pipeline counters</li></ul>
-        <a href="https://topmate.io/shiva_perneti/2432473" target="_blank" rel="noopener" class="btn-primary" style="display:inline-block;text-decoration:none">Get the Complete Kit — ₹299 →</a>
-      </div>
-    </div>
-    <div class="glass-panel" style="display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;padding:1.5rem 2rem;border-radius:20px">
-      <div style="flex:1 1 480px"><div style="font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;opacity:.75;margin-bottom:.35rem">About the Creator</div><h3 style="margin:0 0 .4rem;font-size:1.2rem">Shiva Kumar — Senior IT Talent Acquisition Executive</h3><p style="margin:0;opacity:.88;line-height:1.55;font-size:.95rem">Based in Hyderabad with 9+ years of end-to-end IT and corporate hiring experience. After screening thousands of resumes and partnering with hiring managers across tech consulting and enterprise teams, I built HireLens AI to share practical, no-fluff hiring insights that help candidates move from “Applied” to “Offer.”</p></div>
-      <div><a href="https://www.linkedin.com/in/shiva-kumar-perneti-94075696" target="_blank" rel="noopener" style="display:inline-block;padding:.65rem 1.25rem;border-radius:999px;border:1px solid rgba(148,163,184,.4);text-decoration:none;font-weight:600;font-size:.92rem">Connect on LinkedIn ↗</a></div>
-    </div>
+  <section id="starter-kit-showcase" style="max-width:1040px;margin:3rem auto;padding:0 1.25rem"><div class="glass-panel" style="display:flex;flex-wrap:wrap;gap:2rem;align-items:center;padding:2rem;border-radius:24px;margin-bottom:2rem"><div style="flex:1 1 320px"><img src="/starter-kit-preview.png" alt="The AI Job Search &amp; ATS Starter Kit Bundle Preview" style="width:100%;border-radius:16px;border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 30px rgba(0,0,0,.25)" /></div><div style="flex:1 1 360px"><span class="tag-pill">COMPLETE BUNDLE • INSTANT DOWNLOAD</span><h2 style="font-size:1.65rem;margin:.75rem 0">The AI Job Search &amp; ATS Starter Kit (₹299)</h2><p style="opacity:.88;line-height:1.6;margin-bottom:1rem">Everything you need to pass ATS filters, customize applications in minutes, and negotiate offers with confidence:</p><ul style="list-style:none;padding:0;margin:0 0 1.5rem;line-height:1.8"><li>✓ <strong>3 Editable Resume Templates (.DOCX + .PDF)</strong> — Tech, Fresher &amp; Corporate/Operations</li><li>✓ <strong>50 Copy-Paste AI Prompts Playbook (.PDF)</strong> — JD keywords, bullets &amp; L1 prep</li><li>✓ <strong>Recruiter Insider Scripts (.PDF)</strong> — 90-day notice period &amp; CTC negotiation</li><li>✓ <strong>2-Tab Excel Job &amp; Referral Tracker (.XLSX)</strong> — Automated pipeline counters</li></ul><a href="https://topmate.io/shiva_perneti/2432473" target="_blank" rel="noopener" class="btn-primary" style="display:inline-block;text-decoration:none">Get the Complete Kit — ₹299 →</a></div></div>
+    <div class="glass-panel" style="display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between;padding:1.5rem 2rem;border-radius:20px"><div style="flex:1 1 480px"><div style="font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;opacity:.75;margin-bottom:.35rem">About the Creator</div><h3 style="margin:0 0 .4rem;font-size:1.2rem">Shiva Kumar — Senior IT Talent Acquisition Executive</h3><p style="margin:0;opacity:.88;line-height:1.55;font-size:.95rem">Based in Hyderabad with 9+ years of end-to-end IT and corporate hiring experience. After screening thousands of resumes and partnering with hiring managers across tech consulting and enterprise teams, I built HireLens AI to share practical, no-fluff hiring insights that help candidates move from “Applied” to “Offer.”</p></div><div><a href="https://www.linkedin.com/in/shiva-kumar-perneti-94075696" target="_blank" rel="noopener" style="display:inline-block;padding:.65rem 1.25rem;border-radius:999px;border:1px solid rgba(148,163,184,.4);text-decoration:none;font-weight:600;font-size:.92rem">Connect on LinkedIn ↗</a></div></div>
   </section>
-
   <footer class="site-footer container"><div class="glass-panel footer-inner"><div>&copy; 2026 HireLens AI. Built for smarter job searches.</div><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="privacy.html#affiliate-disclosure">Affiliate Disclosure</a><a href="mailto:hello@hirelensai.pages.dev">Contact</a></div></div></footer>
-
   <script>
-    // One click advances through all ten palettes; the choice persists across visits.
     const themeToggle = document.getElementById("themeToggle");
     const themes = ["light", "dark", "ocean", "forest", "sunset", "rose", "lavender", "midnight", "amber", "mint"];
-    const themeNames = { light: "Light", dark: "Dark", ocean: "Ocean", forest: "Forest", sunset: "Sunset", rose: "Rose", lavender: "Lavender", midnight: "Midnight", amber: "Amber", mint: "Mint" };
+    const themeNames = { light:"Light", dark:"Dark", ocean:"Ocean", forest:"Forest", sunset:"Sunset", rose:"Rose", lavender:"Lavender", midnight:"Midnight", amber:"Amber", mint:"Mint" };
     let currentTheme = localStorage.getItem("hirelens-theme") || "light";
     if (!themes.includes(currentTheme)) currentTheme = "light";
-
     function applyTheme(theme) {
       currentTheme = theme;
       if (theme === "light") document.documentElement.removeAttribute("data-theme");
@@ -102,13 +66,8 @@
       themeToggle.setAttribute("aria-label", `Current theme: ${themeNames[theme]}. Click to change theme.`);
       localStorage.setItem("hirelens-theme", theme);
     }
-
     applyTheme(currentTheme);
-    themeToggle.addEventListener("click", () => {
-      const nextTheme = (themes.indexOf(currentTheme) + 1) % themes.length;
-      applyTheme(themes[nextTheme]);
-    });
-
+    themeToggle.addEventListener("click", () => applyTheme(themes[(themes.indexOf(currentTheme) + 1) % themes.length]));
     const filterBtns = document.querySelectorAll(".pill-btn");
     const searchInput = document.getElementById("searchInput");
     const cards = document.querySelectorAll(".post-card");
