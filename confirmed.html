@@ -10,15 +10,30 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="site-header container">
-    <div class="glass-panel nav-inner">
-      <a href="index.html" class="brand">HireLens <span>AI</span></a>
-      <nav class="nav-links">
-        <a href="index.html">Guides</a>
-        <a href="about.html">About</a>
-        <button id="themeToggle" class="theme-toggle" type="button">Light Glass</button>
-      </nav>
-    </div>
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="glass-panel nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot">HL</span>
+        <span>HireLens AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" class="active">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#starter-kit">ATS Starter Kit</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy & Disclosure</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" type="button">Dark Glass</button>
+      </div>
+    </div>
   </header>
 
   <main class="container">
