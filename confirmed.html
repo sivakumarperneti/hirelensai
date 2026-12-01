@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscription Confirmed — HireLens AI</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="canonical" href="https://hirelensai.pages.dev/confirmed.html" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header container">
+    <div class="glass-panel nav-inner">
+      <a href="index.html" class="brand">HireLens <span>AI</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Guides</a>
+        <a href="about.html">About</a>
+        <button id="themeToggle" class="theme-toggle" type="button">Light Glass</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="glass-panel hero-card" style="text-align: center; max-width: 720px; margin: 2rem auto;">
+        <span class="badge">Subscription Confirmed</span>
+        <h1 style="margin-top: 0.75rem;">You're In! Check Your Inbox for Your Checklist</h1>
+        <p style="max-width: 580px; margin: 0 auto 1.75rem auto;">
+          Your email is officially confirmed. Your <strong>1-Page ATS &amp; 90-Day Notice Checklist</strong> is waiting in the confirmation email you just opened—and you'll receive weekly recruiter screening insights straight to your inbox.
+        </p>
+
+        <div class="inline-cta" style="text-align: left; margin-top: 1.5rem;">
+          <div style="max-width: 540px;">
+            <span class="tag-pill">Immediate Upgrade &bull; &#8377;299</span>
+            <h3 style="margin: 10px 0 6px; font-size: 1.2rem;">Want the Complete Plug-and-Play Job Search System?</h3>
+            <p style="margin-bottom: 0; font-size: 0.94rem;">
+              Get <strong>3 Editable Single-Column ATS Resume Templates</strong> (.DOCX + .PDF), <strong>50 Copy-Paste AI Prompts</strong>, <strong>Notice Period &amp; CTC Negotiation Scripts</strong>, and a <strong>2-Tab Excel Job Tracker</strong>.
+            </p>
+          </div>
+          <a href="https://topmate.io/shiva_perneti/2452473" target="_blank" rel="noopener" class="btn-primary">Get Starter Kit (&#8377;299) &rarr;</a>
+        </div>
+
+        <div style="margin-top: 1.75rem;">
+          <a href="index.html" style="font-size: 0.95rem; text-decoration: underline; opacity: 0.85;">&larr; Browse All 6 Recruiter Guides</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="glass-panel footer-inner">
+      <div>&copy; 2026 HireLens AI. Built for smarter job searches.</div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html#affiliate-disclosure">Affiliate Disclosure</a>
+        <a href="mailto:hello@hirelensai.pages.dev">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("hirelens-theme") || "dark";
+    if (savedTheme === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      themeToggle.textContent = "Light Glass";
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+      themeToggle.textContent = "Dark Glass";
+    }
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      if (isDark) {
+        document.documentElement.removeAttribute("data-theme");
+        localStorage.setItem("hirelens-theme", "light");
+        themeToggle.textContent = "Dark Glass";
+      } else {
+        document.documentElement.setAttribute("data-theme", "dark");
+        localStorage.setItem("hirelens-theme", "dark");
+        themeToggle.textContent = "Light Glass";
+      }
+    });
+  </script>
+</body>
+</html>
